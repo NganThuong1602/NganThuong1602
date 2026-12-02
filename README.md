@@ -67,7 +67,7 @@
 
 Replace project names with [Project name](actual repository URL) when ready. -->
 
-## 🏅 Certifications & Achievements
+## 🏅 Certifications
 
 ### Introduction to Cybersecurity
 
@@ -77,7 +77,15 @@ Replace project names with [Project name](actual repository URL) when ready. -->
   <img src="https://img.shields.io/badge/Cisco-Verify_Certificate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
 </a>
 
-### NSE 2 in Cybersecurity
+### NSE 1 Certified in Cybersecurity 
+
+**Fortinet**
+
+<a href="https://drive.google.com/file/d/1AbT51gGaMO3BJNxpC66M7eNx-VacDjw1/view?usp=drive_link">
+  <img src="https://img.shields.io/badge/Fortinet-Verify_Certificate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
+</a>
+
+### NSE 2 Certified in Cybersecurity 
 
 **Fortinet**
 
