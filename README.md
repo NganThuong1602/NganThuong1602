@@ -41,7 +41,7 @@
 <br />
 <h3 align="center">💻 Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cs,js&amp;theme=dark" alt="Python, Java, C#, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=py,java,cs,js,dart&amp;theme=dark" alt="Python, Java, C#, JavaScript, Dart" />
 </p>
 <br />
 <h3 align="center">⚙️ Frameworks &amp; Database</h3>
@@ -77,7 +77,7 @@ Replace project names with [Project name](actual repository URL) when ready. -->
   <img src="https://img.shields.io/badge/Cisco-Verify_Certificate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
 </a>
 
-### NSE 1 Certified in Cybersecurity 
+### NSE 1 Certified in Cybersecurity
 
 **Fortinet**
 
@@ -85,7 +85,7 @@ Replace project names with [Project name](actual repository URL) when ready. -->
   <img src="https://img.shields.io/badge/Fortinet-Verify_Certificate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
 </a>
 
-### NSE 2 Certified in Cybersecurity 
+### NSE 2 Certified in Cybersecurity
 
 **Fortinet**
 
