@@ -113,11 +113,27 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/NganThuong1602"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <!-- Optional: Add a link to a professional contact page you wish to make public. -->
+  <a href="https://github.com/NganThuong1602">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.facebook.com/nganthuong16022006">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+  <a href="https://www.tiktok.com/@nthg160206">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/nganthuong0206/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
+
+---
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NganThuong1602&amp;label=Profile%20views&amp;color=0891b2&amp;style=flat-square" alt="Profile views counter" />
+  <img src="https://komarev.com/ghpvc/?username=NganThuong1602&label=Profile%20views&color=0891B2&style=flat"/>
 </p>
-<p align="center"><b>🛡️ Thanks for visiting my profile!</b></p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1225,50:164E63,100:0891B2&amp;height=100&amp;section=footer" alt="" />
+
+<p align="center">
+  <b>🛡️ Thanks for visiting my profile!</b>
+</p>
+
