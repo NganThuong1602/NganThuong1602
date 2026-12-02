@@ -78,7 +78,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=NganThuong1602&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=NganThuong1602&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
   <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NganThuong1602&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository languages" />
 </p>
 <p align="center">
@@ -103,7 +103,7 @@
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=NganThuong1602&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=1&amp;column=6" alt="GitHub profile trophies" />
+  <img width="95%" src="https://github-profile-trophy-tawny.vercel.app/?username=NganThuong1602&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=1&amp;column=6" alt="GitHub profile trophies" />
 </p>
 
 ---
