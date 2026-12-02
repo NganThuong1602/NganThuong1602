@@ -57,7 +57,7 @@
 
 ---
 
-## 🚀 Featured Projects
+<!-- ## 🚀 Featured Projects
 
 | Project                    | Description                                                                                         | Technologies                          |
 | :------------------------- | :-------------------------------------------------------------------------------------------------- | :------------------------------------ |
@@ -65,7 +65,7 @@
 | **BarberSmart**            | Contributed to appointment booking, payment workflows, JWT/OTP authentication and access control    | Flutter, NestJS, PostgreSQL, Supabase |
 | **HocMayCMC**              | Contributed to traffic simulation and LSTM-based congestion prediction; evaluated model performance | Python, SUMO, LSTM                    |
 
-<!-- Replace project names with [Project name](actual repository URL) when ready. -->
+Replace project names with [Project name](actual repository URL) when ready. -->
 
 ## 🏅 Certifications & Achievements
 
