@@ -1,16 +1,124 @@
-## Hi there 👋
+<!-- Header -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1225,50:164E63,100:0891B2&amp;height=230&amp;section=header&amp;text=Ngan%20Thai%20Thuong&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=IT%20Student%20%7C%20Cybersecurity%20Enthusiast%20%7C%20Aspiring%20SOC%20Analyst&amp;descSize=17&amp;descAlignY=57" alt="Ngan Thai Thuong | Aspiring SOC Analyst" />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+Cybersecurity+Journey;Aspiring+SOC+Analyst;Network+Security+%26+Log+Analysis;Always+Learning%2C+Always+Improving" alt="Welcome to my Cybersecurity Journey" />
+</p>
 
-<!--
-**NganThuong1602/NganThuong1602** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛡️ About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" width="245" src="./assets/soc-monitor.svg" alt="SOC monitoring illustration" />
+
+- 🎓 Information Technology Student at **CMC University**
+- 🔐 Interested in Cybersecurity and SOC Operations
+- 🌐 Learning Network Security and Linux Log Analysis
+- 🚀 Currently working on a **Mini SOC** project
+- 🎯 Career goal: Become a SOC Analyst
+- 💡 Interested in secure software development
+
+> Always learning, always improving, always securing.
+
+<br clear="both" />
+
+---
+
+## 🛠️ Tech Stack
+
+<h3 align="center">🛡️ Cybersecurity &amp; Networking</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,linux&amp;theme=dark" alt="Kali Linux, Linux" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-205580?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Suricata-EF6C00?style=for-the-badge" alt="Suricata" />
+</p>
+<p align="center">TCP/IP · DNS · DHCP · Routing &amp; Switching · Cisco Packet Tracer</p>
+<br />
+<h3 align="center">💻 Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,cs,js&amp;theme=dark" alt="Python, Java, C#, JavaScript" />
+</p>
+<br />
+<h3 align="center">⚙️ Frameworks &amp; Database</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,dotnet,flutter,nestjs,mysql,postgres,mongodb,supabase&amp;theme=dark&amp;perline=8" alt="Spring, .NET, Flutter, NestJS, MySQL, PostgreSQL, MongoDB, Supabase" />
+</p>
+<p align="center">Streamlit · SQL Server · RESTful API · JWT · Spring Security</p>
+<br />
+<h3 align="center">🧰 Tools &amp; Environment</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,vscode,linux,windows&amp;theme=dark" alt="Git, GitHub, Docker, Jenkins, VS Code, Linux, Windows" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **Mini SOC** · In progress | Researching Linux log analysis, security event detection and alert visualization | Python, Linux, Streamlit |
+| **BarberSmart** | Contributed to appointment booking, payment workflows, JWT/OTP authentication and access control | Flutter, NestJS, PostgreSQL, Supabase |
+| **HocMayCMC** | Contributed to traffic simulation and LSTM-based congestion prediction; evaluated model performance | Python, SUMO, LSTM |
+
+<!-- Replace project names with [Project name](actual repository URL) when ready. -->
+
+## 🏅 Certifications &amp; Achievements
+
+- **Introduction to Cybersecurity** — Cisco Networking Academy
+- **NSE 2 in Cybersecurity** — Fortinet
+- **Academic Merit Scholarship** — Fall semester, 2025–2026
+- **Academic Merit Scholarship** — Summer semester, 2025–2026
+
+<!-- Check the exact Fortinet credential title against your certificate. Add only public verification links that you wish to share. -->
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=NganThuong1602&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NganThuong1602&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository languages" />
+</p>
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com/?user=NganThuong1602&amp;theme=tokyonight" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<!-- The SVGs appear after the Generate contribution snake workflow succeeds. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NganThuong1602/NganThuong1602/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NganThuong1602/NganThuong1602/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/NganThuong1602/NganThuong1602/output/github-snake.svg" alt="GitHub contribution snake" />
+  </picture>
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=NganThuong1602&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=1&amp;column=6" alt="GitHub profile trophies" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/NganThuong1602"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <!-- Optional: Add a link to a professional contact page you wish to make public. -->
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NganThuong1602&amp;label=Profile%20views&amp;color=0891b2&amp;style=flat-square" alt="Profile views counter" />
+</p>
+<p align="center"><b>🛡️ Thanks for visiting my profile!</b></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1225,50:164E63,100:0891B2&amp;height=100&amp;section=footer" alt="" />
