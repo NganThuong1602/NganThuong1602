@@ -80,7 +80,7 @@
 <p align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=NganThuong1602&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
   <img height="170"
-     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NganThuong1602&theme=tokyonight"
+     src="./assets/top-langs.svg"
      alt="Repository languages"/>
 </p>
 <p align="center">
