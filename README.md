@@ -43,6 +43,9 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,java,cs,js,dart&amp;theme=dark" alt="Python, Java, C#, JavaScript, Dart" />
 </p>
+<p align="center">
+  Python · Java · C# · JavaScript · Dart
+</p>
 <br />
 <h3 align="center">⚙️ Frameworks &amp; Database</h3>
 <p align="center">
