@@ -89,7 +89,7 @@ Replace project names with [Project name](actual repository URL) when ready. -->
 
 **Fortinet**
 
-<a href="https://drive.google.com/file/d/1rAZpurV3-h4SBXMC92D8AWN5UEfZSWIL/view?usp=sharing">
+<a href="https://drive.google.com/file/d/1Fb04cBGwOZb5TGoZMt343y8W4WM3c0tu/view?usp=drive_link">
   <img src="https://img.shields.io/badge/Fortinet-Verify_Certificate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
 </a>
 
