@@ -125,6 +125,9 @@
   <a href="https://www.instagram.com/nganthuong0206/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
+  <a href="mailto:nganthainhi@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
 ---
@@ -136,4 +139,3 @@
 <p align="center">
   <b>🛡️ Thanks for visiting my profile!</b>
 </p>
-
