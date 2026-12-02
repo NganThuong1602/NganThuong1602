@@ -67,11 +67,23 @@
 
 <!-- Replace project names with [Project name](actual repository URL) when ready. -->
 
-## 🏅 Certifications &amp; Achievements
+## 🏅 Certifications & Achievements
 
-- **Introduction to Cybersecurity** — Cisco Networking Academy
-- **NSE 2 in Cybersecurity** — Fortinet
-<!-- Check the exact Fortinet credential title against your certificate. Add only public verification links that you wish to share. -->
+### Introduction to Cybersecurity
+
+**Cisco Networking Academy**
+
+<a href="https://drive.google.com/file/d/1nQOMWSP9F3poMkAfzfSae6XTZDD-JPB1/view?usp=sharing">
+  <img src="https://img.shields.io/badge/Cisco-Verify_Certificate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+</a>
+
+### NSE 2 in Cybersecurity
+
+**Fortinet**
+
+<a href="https://drive.google.com/file/d/1rAZpurV3-h4SBXMC92D8AWN5UEfZSWIL/view?usp=sharing">
+  <img src="https://img.shields.io/badge/Fortinet-Verify_Certificate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
+</a>
 
 ---
 
