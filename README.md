@@ -10,7 +10,7 @@
 
 ## 🛡️ About Me
 
-<img align="right" width="245" src="./assets/soc-monitor.svg" alt="SOC monitoring illustration" />
+<img align="right" width="350" src="./assets/eDEX-UI(x1.5).gif" alt="SOC monitoring illustration" />
 
 - 🎓 Information Technology Student at **CMC University**
 - 🔐 Interested in Cybersecurity and SOC Operations
