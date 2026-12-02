@@ -144,10 +144,21 @@ Replace project names with [Project name](actual repository URL) when ready. -->
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NganThuong1602&label=Profile%20views&color=0891B2&style=flat"/>
-</p>
+---
 
 <p align="center">
-  <b>🛡️ Thanks for visiting my profile!</b>
+  <img src="https://komarev.com/ghpvc/?username=NganThuong1602&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
 </p>
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="./assets/gradient-line.svg" width="100%" alt="Gradient Divider"/>
+</p>
+
+<h3 align="center">
+  🛡️ Thanks for visiting my profile! 🚀
+</h3>
+
+<br/>
