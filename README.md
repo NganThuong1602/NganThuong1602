@@ -59,11 +59,11 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| **Mini SOC** · In progress | Researching Linux log analysis, security event detection and alert visualization | Python, Linux, Streamlit |
-| **BarberSmart** | Contributed to appointment booking, payment workflows, JWT/OTP authentication and access control | Flutter, NestJS, PostgreSQL, Supabase |
-| **HocMayCMC** | Contributed to traffic simulation and LSTM-based congestion prediction; evaluated model performance | Python, SUMO, LSTM |
+| Project                    | Description                                                                                         | Technologies                          |
+| :------------------------- | :-------------------------------------------------------------------------------------------------- | :------------------------------------ |
+| **Mini SOC** · In progress | Researching Linux log analysis, security event detection and alert visualization                    | Python, Linux, Streamlit              |
+| **BarberSmart**            | Contributed to appointment booking, payment workflows, JWT/OTP authentication and access control    | Flutter, NestJS, PostgreSQL, Supabase |
+| **HocMayCMC**              | Contributed to traffic simulation and LSTM-based congestion prediction; evaluated model performance | Python, SUMO, LSTM                    |
 
 <!-- Replace project names with [Project name](actual repository URL) when ready. -->
 
@@ -105,9 +105,7 @@
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img width="100%"
-       src="https://github-profile-trophy-reiyua-mirror.vercel.app/?username=NganThuong1602&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"
-       alt="GitHub profile trophies"/>
+  <img width="100%" src="./assets/trophy.svg" alt="GitHub profile trophies"/>
 </p>
 
 ---
