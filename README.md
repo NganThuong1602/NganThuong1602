@@ -71,9 +71,6 @@
 
 - **Introduction to Cybersecurity** — Cisco Networking Academy
 - **NSE 2 in Cybersecurity** — Fortinet
-- **Academic Merit Scholarship** — Fall semester, 2025–2026
-- **Academic Merit Scholarship** — Summer semester, 2025–2026
-
 <!-- Check the exact Fortinet credential title against your certificate. Add only public verification links that you wish to share. -->
 
 ---
