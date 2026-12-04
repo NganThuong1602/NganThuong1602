@@ -36,14 +36,11 @@
   <img width="48" src="https://nmap.org/images/nmap-logo-256x256.png" alt="Nmap"/>
   <img width="48" src="https://go-skill-icons.vercel.app/api/icons?i=burpsuite&amp;theme=dark" alt="Burp Suite"/>
   <img width="48" src="https://suricata.io/wp-content/uploads/2023/09/Logo-Suricata-vert-R.png" alt="Suricata"/>
+  <img width="48" src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="Cisco"/>
 </p>
 
 <p align="center">
-  Kali Linux · Linux · Wireshark · Nmap · Burp Suite · Suricata
-</p>
-
-<p align="center">
-  TCP/IP · DNS · DHCP · Routing &amp; Switching · Cisco Packet Tracer
+  Kali Linux · Linux · Wireshark · Nmap · Burp Suite · Suricata · Cisco
 </p>
 <br />
 <h3 align="center">💻 Programming Languages</h3>
