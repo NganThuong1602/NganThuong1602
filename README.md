@@ -27,17 +27,24 @@
 
 ## 🛠️ Tech Stack
 
-<h3 align="center">🛡️ Cybersecurity &amp; Networking</h3>
+<h3 align="center">🛡️ Cybersecurity & Networking</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux&amp;theme=dark" alt="Kali Linux, Linux" />
+  <img width="48" src="https://skillicons.dev/icons?i=kali" alt="Kali Linux"/>
+  <img width="48" src="https://skillicons.dev/icons?i=linux" alt="Linux"/>
+  <img width="48" src="https://go-skill-icons.vercel.app/api/icons?i=wireshark&amp;theme=dark" alt="Wireshark"/>
+  <img width="48" src="https://nmap.org/images/nmap-logo-256x256.png" alt="Nmap"/>
+  <img width="48" src="https://go-skill-icons.vercel.app/api/icons?i=burpsuite&amp;theme=dark" alt="Burp Suite"/>
+  <img width="48" src="https://suricata.io/wp-content/uploads/2023/09/Logo-Suricata-vert-R.png" alt="Suricata"/>
 </p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-205580?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Suricata-EF6C00?style=for-the-badge" alt="Suricata" />
+  Kali Linux · Linux · Wireshark · Nmap · Burp Suite · Suricata
 </p>
-<p align="center">TCP/IP · DNS · DHCP · Routing &amp; Switching · Cisco Packet Tracer</p>
+
+<p align="center">
+  TCP/IP · DNS · DHCP · Routing &amp; Switching · Cisco Packet Tracer
+</p>
 <br />
 <h3 align="center">💻 Programming Languages</h3>
 <p align="center">
