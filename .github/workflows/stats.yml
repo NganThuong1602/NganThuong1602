@@ -20,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=NganThuong1602&layout=compact&theme=tokyonight&hide_border=true&langs_count=6
+          options: username=NganThuong1602&layout=compact&theme=tokyonight&hide_border=true&langs_count=20&size_weight=0.5&count_weight=0.5
           path: assets/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
